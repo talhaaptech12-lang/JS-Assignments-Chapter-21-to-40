@@ -1,4 +1,4 @@
-            // Chapter 21
+            // Chapter 21 to 25
 
             // Question No. 1
 
@@ -56,3 +56,50 @@
 
     // var userInp= prompt("Enter a word");
     // console.log(userInp.toLowerCase())
+
+
+    // Question No. 11
+    // var userInput = prompt("Enter a word")
+    // console.log(userInput.charAt(0).toUpperCase()+ userInput.slice(1))
+
+    // Question No. 12
+
+    // var num = "23.33";
+    // console.log(num.replace("." , ""))
+
+    // Question No. 14
+
+    // var arry=["cake", "cookie","pie","choco"]
+
+    // var userInput=prompt("what do you want");
+    //     var found = false;
+    // for(let i = 0; i < arry.length; i++){
+    //     if(arry[i] === userInput.toLowerCase()){
+    //         console.log("yes available at index Num ", arry.indexOf(userInput), "in our bakery" )
+    //         found = true;
+    //         break;
+    //     }
+    // }
+    // if(found == false){
+    //     console.log("not available")
+    // }
+
+
+    // Question No. 15
+
+
+
+    // Question No. 16
+
+//     var university= "University of Karachi"
+// var arry = university.split()
+// for(let i = 0; i < university.length; i++){
+//     console.log(university[i])
+// }
+
+
+// Question No. 17
+
+// var userInput= prompt("enter city name");
+
+// console.log(userInput.charAt(userInput.length - 1))
