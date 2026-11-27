@@ -103,3 +103,54 @@
 // var userInput= prompt("enter city name");
 
 // console.log(userInput.charAt(userInput.length - 1))
+
+                    // Chapter 26 to 30
+
+// Question No. 1
+
+// var userInput = +prompt("Enter a number")
+
+// Part a
+// console.log("number", userInput)
+
+// partb
+// var round = Math.round(userInput)
+// console.log(round)
+
+// part c
+
+// var floor = Math.floor(userInput)
+// console.log(floor)
+
+// part d
+
+// var ceil = Math.ceil(userInput)
+// console.log(ceil)
+
+
+// Question no. 2
+
+// var userInput = +prompt("Enter a number")
+
+// Part a
+// console.log("number", userInput)
+
+// partb
+// var round = Math.round(userInput)
+// console.log(round)  
+
+// part c
+
+// var floor = Math.floor(userInput)
+// console.log(floor)
+
+// part d
+
+// var ceil = Math.ceil(userInput)
+// console.log(ceil)
+
+// Question NO. 3
+
+var num = -4;
+
+var num2 = Math
