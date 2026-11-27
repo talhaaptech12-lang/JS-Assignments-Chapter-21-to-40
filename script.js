@@ -151,6 +151,34 @@
 
 // Question NO. 3
 
-var num = -4;
+// var num = -49;
 
-var num2 = Math
+// var num2 = Math.abs(num)
+
+// console.log(num2)
+
+
+// Question NO. 4
+
+// var num = Math.random()*10
+// console.log("random dice value is " , Math.round(num))
+
+// Question No. 5
+
+// var num = Math.random()*10
+// console.log(Math.round(num))
+
+
+// if(Math.round(num) === 1){
+//     console.log("its a tail")
+// }else if(Math.round(num) === 2){
+//     console.log("its a head")
+// }else{
+//     console.log("try again")
+// }
+
+// Question No. 6
+
+// var num = Math.random()*100
+
+// console.log(Math.round(num))
