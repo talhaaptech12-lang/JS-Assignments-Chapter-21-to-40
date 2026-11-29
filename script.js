@@ -182,3 +182,24 @@
 // var num = Math.random()*100
 
 // console.log(Math.round(num))
+
+// Question No. 7
+
+// var userWeight = prompt("Enter your Weight in kg");
+
+// console.log(parseInt(userWeight))
+// console.log(parseFloat(userWeight))
+
+// Question No. 8
+
+
+//  var secretNum = Math.random()*10.;
+// var roundOffSecNum=  Math.round(secretNum)
+//  console.log(roundOffSecNum)
+// var userInput = +prompt("enter a number b/w 1 to 10")
+
+// if(roundOffSecNum === userInput){
+// console.log("cong!")
+// }else{
+//     console.log("Try Again!")
+// }
