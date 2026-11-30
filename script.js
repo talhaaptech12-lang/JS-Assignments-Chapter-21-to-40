@@ -1,95 +1,103 @@
-            // Chapter 21 to 25
+                        // Chapter 21 to 25
 
-            // Question No. 1
+// Question No. 1
 
-        //     var firstName = prompt("Enter your first Name")
-        //     var lastName = prompt("Enter your LastName")
+//     var firstName = prompt("Enter your first Name")
+//     var lastName = prompt("Enter your LastName")
 
-        //    var fullName =  firstName + lastName 
-        //    console.log("wellcome " , fullName)
+//    var fullName =  firstName + lastName 
+//    console.log("wellcome " , fullName)
 
-        // Question No. 2
+// Question No. 2
 
-        // var Mobile = prompt("Enter your Mobile Name")
-        // console.log(Mobile.length)
+// var Mobile = prompt("Enter your Mobile Name")
+// console.log(Mobile.length)
 
-        // Question No. 3
+// Question No. 3
 
-        // var Country = "Pakistani"
-        // console.log(Country.indexOf("n"))
+// var Country = "Pakistani"
+// console.log(Country.indexOf("n"))
 
-        // Question No. 4
-        // var greet = "Hello World";
-        // console.log(greet.lastIndexOf("l"))
+// Question No. 4
+// var greet = "Hello World";
+// console.log(greet.lastIndexOf("l"))
 
-        // Question No. 5
+// Question No. 5
 
-        // var country = "Pakistani";
-        // console.log("Character at index 3:", country.charAt(3))
+// var country = "Pakistani";
+// console.log("Character at index 3:", country.charAt(3))
 
-        // Question No. 6
+// Question No. 6
 
-        //     var firstName = prompt("Enter your first Name")
-        //     var lastName = prompt("Enter your LastName")
+//     var firstName = prompt("Enter your first Name")
+//     var lastName = prompt("Enter your LastName")
 
-        //    var fullName =  firstName.concat(lastName)  
-        //    console.log("wellcome " , fullName)
+//    var fullName =  firstName.concat(lastName)  
+//    console.log("wellcome " , fullName)
 
-        // Question No. 7
+// Question No. 7
 
-        // var city = "Hyderabad";
-        // console.log(city.replace("Hyder", "Islam"))
+// var city = "Hyderabad";
+// console.log(city.replace("Hyder", "Islam"))
 
-        // Question No. 8
+// Question No. 8
 
-        // var para = "Ali and Hammad are good friends and they are playing football."
+// var para = "Ali and Hammad are good friends and they are playing football."
 
-        // console.log(para.replaceAll("and", "&"))
+// console.log(para.replaceAll("and", "&"))
 
-    // Question No. 09
+// Question No. 09
 
-    // var str = "472";
-    // var num = Number(str)
-    // console.log(typeof num)
+// var str = "472";
+// var num = Number(str)
+// console.log(typeof num)
 
-    // Question No. 10
+// Question No. 10
 
-    // var userInp= prompt("Enter a word");
-    // console.log(userInp.toLowerCase())
-
-
-    // Question No. 11
-    // var userInput = prompt("Enter a word")
-    // console.log(userInput.charAt(0).toUpperCase()+ userInput.slice(1))
-
-    // Question No. 12
-
-    // var num = "23.33";
-    // console.log(num.replace("." , ""))
-
-    // Question No. 14
-
-    // var arry=["cake", "cookie","pie","choco"]
-
-    // var userInput=prompt("what do you want");
-    //     var found = false;
-    // for(let i = 0; i < arry.length; i++){
-    //     if(arry[i] === userInput.toLowerCase()){
-    //         console.log("yes available at index Num ", arry.indexOf(userInput), "in our bakery" )
-    //         found = true;
-    //         break;
-    //     }
-    // }
-    // if(found == false){
-    //     console.log("not available")
-    // }
+// var userInp= prompt("Enter a word");
+// console.log(userInp.toLowerCase())
 
 
-    // Question No. 15
+// Question No. 11
+// var userInput = prompt("Enter a word")
+// console.log(userInput.charAt(0).toUpperCase()+ userInput.slice(1))
+
+// Question No. 12
+
+// var num = "23.33";
+// console.log(num.replace("." , ""))
+// Question No. 13
+// var userInput = prompt("Enter your name without Special Char")
+// var specialChar= "@.!,"
+// if(userInput === specialChar){
+//     console.log("enter a valid")
+// }else{
+//     console.log("successful")
+// }
+
+// Question No. 14
+
+// var arry=["cake", "cookie","pie","choco"]
+
+// var userInput=prompt("what do you want");
+//     var found = false;
+// for(let i = 0; i < arry.length; i++){
+//     if(arry[i] === userInput.toLowerCase()){
+//         console.log("yes available at index Num ", arry.indexOf(userInput), "in our bakery" )
+//         found = true;
+//         break;
+//     }
+// }
+// if(found == false){
+//     console.log("not available")
+// }
+
+
+// Question No. 15
 
 
 
-    // Question No. 16
+// Question No. 16
 
 //     var university= "University of Karachi"
 // var arry = university.split()
@@ -104,7 +112,7 @@
 
 // console.log(userInput.charAt(userInput.length - 1))
 
-                    // Chapter 26 to 30
+// Chapter 26 to 30
 
 // Question No. 1
 
@@ -137,7 +145,7 @@
 
 // partb
 // var round = Math.round(userInput)
-// console.log(round)  
+// console.log(round)
 
 // part c
 
