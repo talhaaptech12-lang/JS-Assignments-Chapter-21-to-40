@@ -277,3 +277,31 @@
 // var date = new Date()
 // var lastday = new Date(date.getFullYear(), date.getMonth() + 1, 0)
 // console.log(lastday.getDate())
+
+// Question No. 09
+
+// var ramadan=  new Date("2015-06-18").getTime()
+// console.log(ramadan)
+// var currentDate= new Date().getTime()
+// console.log(currentDate)
+// var difference =  currentDate - ramadan
+// console.log(difference)
+// var pastDays= Math.floor(difference / 86400000)
+// console.log(pastDays)
+
+// Question No.10
+// var date = new Date("2015").getTime()
+// console.log(date)
+// var currentDate= new Date().getTime();
+// console.log(currentDate)
+// var difference = currentDate - date 
+// console.log(difference)
+// var seconds = difference / 1000
+// console.log(seconds)
+
+// Question No.11
+// var currTime = new Date();
+// console.log(currTime)
+// var oneHourBefore = new Date(currTime.getTime() - 3600000)
+// console.log(oneHourBefore)
+
