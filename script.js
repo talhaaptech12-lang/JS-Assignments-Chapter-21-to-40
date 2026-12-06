@@ -200,7 +200,6 @@
 
 // Question No. 8
 
-
 //  var secretNum = Math.random()*10.;
 // var roundOffSecNum=  Math.round(secretNum)
 //  console.log(roundOffSecNum)
@@ -211,3 +210,70 @@
 // }else{
 //     console.log("Try Again!")
 // }
+
+// Chapter 31 to 40
+// Question No. 1
+// var currentTime= new Date()
+// console.log(currentTime)
+
+// Question No. 2
+
+// var date = new Date();
+// var month = ["jan","feb","mar","apr","may","jun","july","aug","sep","oct","nov","dec"]
+// var monthName= month[date.getMonth()]
+// console.log(monthName)
+
+// Question No. 3
+
+// var day =  new Date();
+// var days = ["sunday","saturday","monday","tuesday","wednesday","thursday","Friday"];
+// var currentDay = days[day.getDay()].slice(0,3)
+// console.log(currentDay)
+
+// Question No. 4
+// var day =  new Date();
+// var days = ["sunday","saturday","monday","tuesday","wednesday","thursday","Friday"];
+// var currentDay = days[day.getDay()].slice(0,3)
+// console.log(currentDay)
+// if(currentDay === "sun" || currentDay === "sat"){
+//     console.log("its Funday")
+// }else{
+//     console.log("keep working")
+// }
+
+// Question No. 5
+// var date = new Date();
+// var currDate = date.getDate()
+// console.log(currDate)
+
+// if(currDate <= 15){
+//     console.log("First fifteen days of the month")
+// }else{
+//     console.log("last days of the month")
+// }
+
+// Question No.06
+// var date = new Date();
+// console.log(date)
+// var Milisec = Date.now()
+// console.log(Milisec)
+// var minutes = Date.now()/ (1000*60)
+// console.log(minutes)
+
+// Question No.07
+
+// var date = new Date()
+// var hours = date.getHours()
+// console.log(hours)
+
+// if(hours <= 12){
+// console.log("It's AM")
+// }else{
+//     console.log("It's PM")
+// }
+
+// Question No. 08
+
+// var date = new Date()
+// var lastday = new Date(date.getFullYear(), date.getMonth() + 1, 0)
+// console.log(lastday.getDate())
