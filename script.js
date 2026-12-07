@@ -314,4 +314,28 @@
 // console.log(pastDate)
 
 // Question No. 13
+// var userAge = prompt("Enter your Age");
+// var currentYear = new Date().getFullYear();
+// var difference = currentYear - userAge
+// console.log(difference)
+
+// Question No. 14
+
+// var customerName= "ABC Company";
+// var months = ["jan", "feb", "mar", "apr", "may", "june", "july","aug","sep","oct","nov","dec"]
+// var month = months[new Date().getMonth()];
+// console.log(month)
+// var numberOfUnits = 420;
+// var chargesPerUnit = 20;
+//  var latePaymentSurcharge =  350;
+//  var paymentLastDate = new Date().getDate();
+// var netPaymentWithInDueDate = numberOfUnits * chargesPerUnit;
+//  if(paymentLastDate <= 15){
+//  console.log(month , "bill is ", netPaymentWithInDueDate, "Rupees")
+//  }else{
+// var grossAmountPayble = netPaymentWithInDueDate + latePaymentSurcharge
+//  console.log(grossAmountPayble)
+//  }
+
+// Chapter 35 to 38
 
