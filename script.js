@@ -305,3 +305,13 @@
 // var oneHourBefore = new Date(currTime.getTime() - 3600000)
 // console.log(oneHourBefore)
 
+// Question No. 12
+
+// var currDate = new Date();
+// console.log(currDate)
+// var pastDate = new Date();
+// pastDate.setFullYear(pastDate.getFullYear() - 100)
+// console.log(pastDate)
+
+// Question No. 13
+
