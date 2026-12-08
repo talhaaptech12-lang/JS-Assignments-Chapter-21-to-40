@@ -407,6 +407,11 @@
 // Question No. 8
 
 
-function hypotnus(num1, num2){
-
-}
+// function hypotnus(base, perpendicular){
+// function squares(){
+//    return (base * base) + (perpendicular * perpendicular)
+// }
+// var result = Math.sqrt(squares())
+// return result
+// }
+// console.log(hypotnus(2,2))
