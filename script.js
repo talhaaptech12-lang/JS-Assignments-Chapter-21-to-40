@@ -339,3 +339,74 @@
 
 // Chapter 35 to 38
 
+// Question No. 1
+
+// function time(){
+//     console.log(new Date())
+// }
+// time()
+
+// Question No 2
+// var firstName = prompt("Enter your First Name")
+// var lastName = prompt("Enter your Last Name")
+// function greet(){
+//     console.log("Welcome ", firstName + " " + lastName)
+// }
+// greet()
+
+// Question No. 3
+
+// var firstInput= +prompt("Enter a first Number")
+// var secondInput= +prompt("Enter a 2nd Number");
+
+// function sum(){
+//     console.log(firstInput + secondInput)
+// }
+// sum()
+
+
+// Question No. 4
+
+// function working (num1, num2 , operator){
+// var result = num1 + num2;
+//     return result
+// }
+// console.log(working(2, 2, "+"))
+
+// Question No. 5
+
+// function squares(number){
+// var result = number * number
+// return result
+// }
+// console.log(squares(5))
+
+
+// Question no. 6
+
+// function factorial (number){
+//     var fact = 1;
+//     for(let i = 1; i <= number; i++ ){
+//         fact = fact *i
+//     }
+//     return fact;
+// }
+// console.log(factorial(5))
+
+// Question No 7
+// function counting(num1, num2){
+    
+//     for(let i = num1; i <= num2; i++){
+//         console.log(i)
+//     }
+    
+// }
+// counting(1,5)
+
+
+// Question No. 8
+
+
+function hypotnus(num1, num2){
+
+}
