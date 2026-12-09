@@ -415,3 +415,42 @@
 // return result
 // }
 // console.log(hypotnus(2,2))
+
+// Question No 09
+
+// argument as value
+// function areaOfRect(hieght, width){
+// console.log(hieght*width)
+// }
+// areaOfRect(2,3)
+
+// argument as variable
+
+// function areaOfRect(hieght, width){
+// let area = hieght * width;
+// return area
+// }
+// var hieght = 7;
+// var width = 3;
+// console.log(areaOfRect(hieght, width))
+
+// Question No. 10
+
+// function palindrome(word){
+//     var reverse = word.split("").reverse().join("");
+//     if(word === reverse){
+//         console.log("its Palindrome")
+//     }else{
+//         console.log("its not a palindrome")
+//     }
+// }
+// palindrome("mas")
+
+// Question no. 11
+
+// function capital(word){
+// var cap = word.toUpperCase()
+// return cap
+// }
+
+// console.log(capital("ali is"))
