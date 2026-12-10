@@ -454,3 +454,42 @@
 // }
 
 // console.log(capital("ali is"))
+
+// Question no. 12
+    // function checkWord(sentence){
+    //  var   words = sentence.split(" ")
+    //  var longestWord = ""
+    //     for(let i = 0; i < words.length; i++){
+    //         if(words[i].length > longestWord.length){
+    //             longestWord = words[i]
+    //         }
+    //     }
+    //     return longestWord;
+    // }
+    // console.log(checkWord("this is development"));
+// Question No. 13
+
+// function counter(sentence, specifiedLetter){
+//     var count = 0;
+//     for(let i = 0; i < sentence.length; i++){
+//         if(sentence[i] === specifiedLetter){
+//             count++
+//         }
+//     }
+//     return count;
+// }
+// console.log(counter("ali is a boy with a good quality", "t"))
+
+// Question No.14
+
+// function calCircumference(radius){
+//     var circumnference = 2*3.142*radius;
+//     return circumnference
+// }
+// console.log(calCircumference(2))
+
+// function calAreaOfCircle(radius){
+//     var areaOfCircle = 3.142*radius*radius;
+//     return areaOfCircle;
+// }
+// console.log(calAreaOfCircle(5))
