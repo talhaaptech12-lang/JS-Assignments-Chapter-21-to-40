@@ -493,3 +493,25 @@
 //     return areaOfCircle;
 // }
 // console.log(calAreaOfCircle(5))
+
+// Chapter 38 to 42
+
+
+// Question No. 1
+// function power(a,b){
+    
+//     return a ** b
+// }
+// console.log(power(2,3))
+
+// Question No.2
+
+// function checkLeapYear(year) {
+//     if (year % 400 === 0 || (year % 4 === 0 && year % 100 !== 0)) {
+//         return "Leap Year";
+//     } else {
+//         return "Not a Leap Year";
+//     }
+// }
+
+// console.log(checkLeapYear(2024));
