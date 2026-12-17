@@ -515,3 +515,36 @@
 // }
 
 // console.log(checkLeapYear(2024));
+
+// Question No. 4
+
+// var totalMarks = 300;
+// function main(marks1,marks2,marks3){
+//     console.log( average(marks1,marks2,marks3).toFixed(2))
+//      console.log(percentage(marks1,marks2,marks3).toFixed(2))
+// }
+// function average(marks1,marks2,marks3){
+// return (marks1+marks2+marks3)/3
+// }
+// function percentage(marks1,marks2,marks3){
+// return ((marks1+marks2+marks3)/totalMarks)*100
+// }
+// main(87,29,57)
+
+
+function remove(sentence){
+if(sentence.length <= 25 ){
+    var result = "";
+    for(let i =0; i < sentence.length; i++){
+        if(sentence[i] === "a" || sentence[i] === "e" || sentence[i] === "i" || sentence[i] === "o" || sentence[i] === "u"){
+            continue;
+        }
+        result += sentence[i] 
+    }
+
+return result;
+}
+return ("25 char allowed only")
+    
+}
+console.log(remove("hello world"))  
