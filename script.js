@@ -579,3 +579,15 @@
 // console.log("Inches:", kmToInches(10));
 // console.log("Feet:", kmToFeet(10));
 // console.log("Centimeters:", kmToCentimeters(10));
+
+// Question No. 9
+
+// function overTimePay(overTimeHrs){
+// //    var workingHrs = 8;
+//    var overTimePayment = 0;
+//     if(overTimeHrs > 0){
+//        overTimePayment=  overTimeHrs * 12
+//     }
+//     return overTimePayment
+// }
+// console.log(overTimePay(2))
