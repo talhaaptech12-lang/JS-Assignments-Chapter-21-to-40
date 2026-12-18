@@ -531,20 +531,51 @@
 // }
 // main(87,29,57)
 
+// // Question No. 6
+// function remove(sentence){
+// if(sentence.length <= 25 ){
+//     var result = "";
+//     for(let i =0; i < sentence.length; i++){
+//         if(sentence[i] === "a" || sentence[i] === "e" || sentence[i] === "i" || sentence[i] === "o" || sentence[i] === "u"){
+//             continue;
+//         }
+//         result += sentence[i] 
+//     }
 
-function remove(sentence){
-if(sentence.length <= 25 ){
-    var result = "";
-    for(let i =0; i < sentence.length; i++){
-        if(sentence[i] === "a" || sentence[i] === "e" || sentence[i] === "i" || sentence[i] === "o" || sentence[i] === "u"){
-            continue;
-        }
-        result += sentence[i] 
-    }
-
-return result;
-}
-return ("25 char allowed only")
+// return result;
+// }
+// return ("25 char allowed only")
     
-}
-console.log(remove("hello world"))  
+// }
+// console.log(remove("hello world"))  
+
+// Question Node. 7
+
+// function (sentence){
+// switch(sentence ){
+//     case:
+// }
+// }
+
+// // Question No. 8
+// function kmToMeters(km) {
+//     return km * 1000;
+// }
+
+// function kmToInches(km) {
+//     return km * 39370.1;
+// }
+
+// function kmToFeet(km) {
+//     return km * 3280.84;
+// }
+
+// function kmToCentimeters(km) {
+//     return km * 100000;
+// }
+
+
+// console.log("Meters:", kmToMeters(10));
+// console.log("Inches:", kmToInches(10));
+// console.log("Feet:", kmToFeet(10));
+// console.log("Centimeters:", kmToCentimeters(10));
